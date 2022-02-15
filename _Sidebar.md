@@ -9,7 +9,7 @@
 
 </details>
 
-### 작업 내력
+### 작업 내역
 <details>
 <summary>1주차 작업 내역</summary>
 
