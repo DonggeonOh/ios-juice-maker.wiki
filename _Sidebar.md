@@ -6,6 +6,7 @@
  - [수요일](https://github.com/DonggeonOh/ios-juice-maker/wiki/데일리스크럼-1주차-수요일)
  - [목요일](https://github.com/DonggeonOh/ios-juice-maker/wiki/데일리스크럼-1주차-목요일)
  - [금요일](https://github.com/DonggeonOh/ios-juice-maker/wiki/데일리스크럼-1주차-금요일)
+ - [토요일](https://github.com/DonggeonOh/ios-juice-maker/wiki/데일리스크럼-1주차-토요일)
 
 </details>
 
@@ -17,5 +18,6 @@
  - [수요일](https://github.com/DonggeonOh/ios-juice-maker/wiki/작업내역-1주차-수요일)
  - [목요일](https://github.com/DonggeonOh/ios-juice-maker/wiki/작업내역-1주차-목요일)
  - [금요일](https://github.com/DonggeonOh/ios-juice-maker/wiki/작업내역-1주차-금요일)
+ - [토요일](https://github.com/DonggeonOh/ios-juice-maker/wiki/작업내역-1주차-토요일)
 
 </details>
